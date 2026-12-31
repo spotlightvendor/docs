@@ -445,6 +445,6 @@ body:has(.sv-home) #content-area .mdx-content > h2 {
 }
 
 /* Show the right-hand "On this page" list only on longer articles */
-#content-side-layout:not(:has(#table-of-contents li:nth-of-type(4))) {
+#content-side-layout:not(:has(#table-of-contents li:nth-of-type(3))) {
   display: none !important;
 }
