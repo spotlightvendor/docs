@@ -1,14 +1,38 @@
 {
   "$schema": "https://mintlify.com/docs.json",
-  "theme": "mint",
+  "theme": "luma",
   "name": "SpotlightVendor Help Center",
   "description": "Help and documentation for SpotlightVendor — vendor compliance and bid management for senior living and healthcare facilities.",
   "colors": {
-    "primary": "#3D6BFF",
-    "light": "#4164EB",
-    "dark": "#2D54E6"
+    "primary": "#2C52E9",
+    "light": "#6E8BF2",
+    "dark": "#2C52E9"
+  },
+  "logo": {
+    "light": "/logo/light.svg",
+    "dark": "/logo/dark.svg",
+    "href": "https://www.spotlightvendor.com"
   },
   "favicon": "/favicon.ico",
+  "fonts": {
+    "heading": {
+      "family": "Marcellus",
+      "weight": 400
+    },
+    "body": {
+      "family": "Inter"
+    }
+  },
+  "background": {
+    "color": {
+      "light": "#FFFFFF",
+      "dark": "#0F0631"
+    }
+  },
+  "appearance": {
+    "default": "light",
+    "strict": true
+  },
   "icons": {
     "library": "lucide"
   },
@@ -16,7 +40,27 @@
     "eyebrows": "breadcrumbs"
   },
   "contextual": {
-    "options": ["copy", "view"]
+    "options": [
+      "copy",
+      "view"
+    ]
+  },
+  "navbar": {
+    "links": [
+      {
+        "label": "Visit website",
+        "href": "https://www.spotlightvendor.com"
+      },
+      {
+        "label": "Contact support",
+        "href": "/account/contact-support"
+      }
+    ],
+    "primary": {
+      "type": "button",
+      "label": "Sign in",
+      "href": "https://app.spotlightvendor.com"
+    }
   },
   "navigation": {
     "directory": "card",
@@ -106,26 +150,10 @@
       }
     ]
   },
-  "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
-  },
-  "navbar": {
-    "links": [
-      {
-        "label": "Contact support",
-        "href": "/account/contact-support"
-      }
-    ],
-    "primary": {
-      "type": "button",
-      "label": "Sign in",
-      "href": "https://app.spotlightvendor.com"
-    }
-  },
   "footer": {
     "socials": {
-      "website": "https://spotlightvendor.com"
+      "website": "https://www.spotlightvendor.com",
+      "linkedin": "https://www.linkedin.com/company/spotlightvendor"
     }
   }
 }
