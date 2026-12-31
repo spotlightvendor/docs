@@ -374,14 +374,30 @@ body:has(.sv-home) #page-context-menu {
   outline-offset: 3px;
 }
 
-.sv-home-search svg {
+.sv-home-search-icon {
   flex-shrink: 0;
-  color: #2C52E9;
+  width: 18px;
+  height: 18px;
+  background-color: #2C52E9;
+  -webkit-mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><circle cx='11' cy='11' r='7'/><path d='m20 20-3.5-3.5'/></svg>") no-repeat center / contain;
+          mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><circle cx='11' cy='11' r='7'/><path d='m20 20-3.5-3.5'/></svg>") no-repeat center / contain;
 }
 
 /* ------------------------------------------------------------------
    Cards: consistent size, subtle borders, cobalt icons
    ------------------------------------------------------------------ */
+#content-area .columns:not(.suggested-articles) {
+  row-gap: 1rem !important;
+}
+
+#content-area .columns:not(.suggested-articles) > .card {
+  margin: 0 !important;
+}
+
+#content-area .card [data-component-part="card-title"] {
+  margin-top: 0.875rem !important;
+}
+
 #content-area .card:not(.suggested-articles .card) {
   height: 100%;
   border: 1px solid rgb(15 6 49 / 0.10) !important;
@@ -424,7 +440,7 @@ body:has(.sv-home) #page-context-menu {
 }
 
 /* Homepage section headings sit a little closer to their cards */
-body:has(.sv-home) #content-area h2 {
+body:has(.sv-home) #content-area .mdx-content > h2 {
   margin-top: 2.5rem;
 }
 
