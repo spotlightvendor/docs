@@ -297,6 +297,11 @@ html:not(.dark) :is(#page-title, #content-area h1, #content-area h2, #content-ar
   #body-content {
     padding-left: 0 !important;
   }
+
+  #content-area {
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
 }
 
 /* Pages without an "On this page" list: drop the empty right column
