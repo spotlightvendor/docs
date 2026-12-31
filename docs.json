@@ -45,16 +45,6 @@
     ]
   },
   "navbar": {
-    "links": [
-      {
-        "label": "Visit website",
-        "href": "https://www.spotlightvendor.com"
-      },
-      {
-        "label": "Contact support",
-        "href": "/account/contact-support"
-      }
-    ],
     "primary": {
       "type": "button",
       "label": "Sign in",
