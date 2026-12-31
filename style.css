@@ -298,3 +298,9 @@ html:not(.dark) :is(#page-title, #content-area h1, #content-area h2, #content-ar
     padding-left: 0 !important;
   }
 }
+
+/* Pages without an "On this page" list: drop the empty right column
+   so the article sits centered. */
+#content-side-layout:not(:has(#table-of-contents)) {
+  display: none !important;
+}
