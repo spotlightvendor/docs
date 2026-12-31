@@ -2,7 +2,7 @@
   "$schema": "https://mintlify.com/docs.json",
   "theme": "luma",
   "name": "SpotlightVendor Help Center",
-  "description": "Help and documentation for SpotlightVendor — vendor compliance and bid management for senior living and healthcare facilities.",
+  "description": "Help and documentation for SpotlightVendor, the vendor compliance, management and procurement platform for senior living.",
   "colors": {
     "primary": "#2C52E9",
     "light": "#6E8BF2",
@@ -65,21 +65,8 @@
     "directory": "card",
     "groups": [
       {
-        "group": "For Facilities",
+        "group": "Organizations",
         "icon": "building-2",
-        "expanded": true,
-        "root": "facilities/index",
-        "pages": [
-          "facilities/getting-started",
-          "facilities/invite-existing-vendors",
-          "facilities/post-an-rfp",
-          "facilities/review-and-award-bids",
-          "facilities/manage-organization"
-        ]
-      },
-      {
-        "group": "For Property Managers",
-        "icon": "briefcase",
         "expanded": true,
         "root": "property-managers/index",
         "pages": [
@@ -91,7 +78,20 @@
         ]
       },
       {
-        "group": "For Vendors",
+        "group": "Community teams",
+        "icon": "house",
+        "expanded": true,
+        "root": "facilities/index",
+        "pages": [
+          "facilities/getting-started",
+          "facilities/invite-existing-vendors",
+          "facilities/post-an-rfp",
+          "facilities/review-and-award-bids",
+          "facilities/manage-organization"
+        ]
+      },
+      {
+        "group": "Vendors",
         "icon": "handshake",
         "expanded": true,
         "root": "vendors/index",
@@ -103,7 +103,7 @@
         ]
       },
       {
-        "group": "Compliance & Documents",
+        "group": "Compliance and documents",
         "icon": "shield-check",
         "expanded": true,
         "root": "compliance/index",
@@ -116,7 +116,7 @@
         ]
       },
       {
-        "group": "Billing & Plans",
+        "group": "Billing and plans",
         "icon": "credit-card",
         "expanded": true,
         "root": "billing/index",
@@ -128,7 +128,7 @@
         ]
       },
       {
-        "group": "Account & Support",
+        "group": "Account and support",
         "icon": "life-buoy",
         "expanded": true,
         "root": "account/index",

@@ -309,3 +309,126 @@ html:not(.dark) :is(#page-title, #content-area h1, #content-area h2, #content-ar
 #content-side-layout:not(:has(#table-of-contents)) {
   display: none !important;
 }
+
+/* ------------------------------------------------------------------
+   Homepage: wider layout, centered header and search
+   ------------------------------------------------------------------ */
+@media (min-width: 1024px) {
+  body:has(.sv-home) #content-area {
+    max-width: 1080px !important;
+  }
+}
+
+body:has(.sv-home) #header {
+  text-align: center;
+}
+
+body:has(.sv-home) #header :is(h1, #page-title) {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+body:has(.sv-home) #header p {
+  max-width: 36rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* the contextual "Copy page" menu isn't needed on the homepage */
+body:has(.sv-home) #header [class*="contextual"],
+body:has(.sv-home) #page-context-menu {
+  display: none !important;
+}
+
+.sv-home-search-wrap {
+  display: flex;
+  justify-content: center;
+  margin: 0.5rem 0 3rem;
+}
+
+.sv-home-search {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+  max-width: 40rem;
+  height: 3.5rem;
+  padding: 0 1.25rem;
+  background-color: #ffffff;
+  border: 1px solid rgb(15 6 49 / 0.14);
+  border-radius: 9999px;
+  color: rgb(15 6 49 / 0.55);
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  font-size: 1rem;
+  text-align: left;
+  cursor: text;
+  transition: border-color 0.15s ease-out, box-shadow 0.15s ease-out;
+}
+
+.sv-home-search:hover {
+  border-color: rgb(44 82 233 / 0.5);
+}
+
+.sv-home-search:focus-visible {
+  outline: 2px solid #2C52E9;
+  outline-offset: 3px;
+}
+
+.sv-home-search svg {
+  flex-shrink: 0;
+  color: #2C52E9;
+}
+
+/* ------------------------------------------------------------------
+   Cards: consistent size, subtle borders, cobalt icons
+   ------------------------------------------------------------------ */
+#content-area .card:not(.suggested-articles .card) {
+  height: 100%;
+  border: 1px solid rgb(15 6 49 / 0.10) !important;
+  border-radius: 12px !important;
+  box-shadow: none !important;
+  transition: border-color 0.15s ease-out;
+}
+
+#content-area .card:not(.suggested-articles .card):hover {
+  border-color: rgb(44 82 233 / 0.45) !important;
+}
+
+#content-area .card:not(.suggested-articles .card) [data-component-part="card-content-container"] {
+  padding: 24px !important;
+}
+
+#content-area .card [data-component-part="card-icon"] {
+  color: #2C52E9 !important;
+}
+
+#content-area .card [data-component-part="card-icon"] svg {
+  background-color: #2C52E9 !important;
+}
+
+#content-area .card [data-component-part="card-title"] {
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif !important;
+  font-size: 18px !important;
+  font-weight: 600 !important;
+  color: #0F0631;
+}
+
+#content-area .card [data-component-part="card-content"],
+#content-area .card [data-component-part="card-content"] p {
+  font-size: 14.5px !important;
+  line-height: 1.55;
+}
+
+.dark #content-area .card [data-component-part="card-title"] {
+  color: #ffffff;
+}
+
+/* Homepage section headings sit a little closer to their cards */
+body:has(.sv-home) #content-area h2 {
+  margin-top: 2.5rem;
+}
+
+/* Show the right-hand "On this page" list only on longer articles */
+#content-side-layout:not(:has(#table-of-contents li:nth-of-type(4))) {
+  display: none !important;
+}
