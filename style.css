@@ -285,3 +285,16 @@ html:not(.dark) :is(#page-title, #content-area h1, #content-area h2, #content-ar
 #content-area .code-block {
   border-radius: 10px;
 }
+
+/* Hide the left navigation on desktop. Readers move through the Help Center
+   with the home page cards, section pages, breadcrumbs, search and
+   Previous/Next links. On phones the navigation stays in the menu button. */
+@media (min-width: 1024px) {
+  #sidebar-content {
+    display: none !important;
+  }
+
+  #body-content {
+    padding-left: 0 !important;
+  }
+}
