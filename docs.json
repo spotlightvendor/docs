@@ -10,8 +10,7 @@
   },
   "logo": {
     "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg",
-    "href": "https://www.spotlightvendor.com"
+    "dark": "/logo/dark.svg"
   },
   "favicon": "/favicon.ico",
   "fonts": {
