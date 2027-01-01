@@ -143,17 +143,6 @@
     "socials": {
       "website": "https://www.spotlightvendor.com",
       "linkedin": "https://www.linkedin.com/company/spotlightvendor"
-    },
-    "links": [
-      {
-        "header": "SpotlightVendor",
-        "items": [
-          {
-            "label": "Visit spotlightvendor.com",
-            "href": "https://www.spotlightvendor.com"
-          }
-        ]
-      }
-    ]
+    }
   }
 }

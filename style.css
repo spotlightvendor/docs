@@ -453,10 +453,3 @@ body:has(.sv-home) #content-area .mdx-content > h2 {
 body:has(.sv-home) #search-bar-entry {
   display: none !important;
 }
-
-/* Footer: let the "Visit spotlightvendor.com" link show in full */
-footer a[href="https://www.spotlightvendor.com"] {
-  max-width: none !important;
-  overflow: visible !important;
-  text-overflow: clip !important;
-}
