@@ -448,3 +448,8 @@ body:has(.sv-home) #content-area .mdx-content > h2 {
 #content-side-layout:not(:has(#table-of-contents li:nth-of-type(3))) {
   display: none !important;
 }
+
+/* Homepage has its own large search, so hide the top bar search there */
+body:has(.sv-home) #search-bar-entry {
+  display: none !important;
+}
